@@ -97,8 +97,4 @@ design/            arayüz tasarımları ve tasarım değişkenleri (tokens.json
 
 Yeni bir hareket eklemek için `application/recognizers/` altına bir tanıyıcı ve `application/actions.py` içine bir işleyici eklemek yeterlidir.
 
-## Ekip
 
-- Muhammed Hammud Elalavi (takım kaptanı)
-- Yasir Elkeleş
-- İbrahim Ebu Şeneb
